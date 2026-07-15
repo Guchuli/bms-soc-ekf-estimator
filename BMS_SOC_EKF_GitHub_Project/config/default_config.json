@@ -1,0 +1,28 @@
+{
+  "capacity_ah": 50.0,
+  "coulombic_efficiency": 0.995,
+  "sample_time_s": 1.0,
+  "true_parameters": {
+    "r0_ohm": 0.0060,
+    "r1_ohm": 0.0040,
+    "c1_f": 2400.0,
+    "r2_ohm": 0.0025,
+    "c2_f": 18000.0
+  },
+  "initial_guess": {
+    "r0_ohm": 0.0080,
+    "r1_ohm": 0.0060,
+    "c1_f": 1500.0,
+    "r2_ohm": 0.0040,
+    "c2_f": 12000.0
+  },
+  "ekf": {
+    "process_noise_soc": 1e-8,
+    "process_noise_v1": 2e-6,
+    "process_noise_v2": 2e-6,
+    "voltage_noise_std_v": 0.008,
+    "initial_soc_std": 0.15,
+    "initial_polarization_std_v": 0.05
+  },
+  "random_seed": 20260715
+}

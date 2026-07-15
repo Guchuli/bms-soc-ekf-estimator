@@ -1,0 +1,14 @@
+{
+  "capacity_ah": 50.0,
+  "r0_ohm": 0.005985823624197358,
+  "r1_ohm": 0.0039860525078953,
+  "c1_f": 2387.0060207123884,
+  "r2_ohm": 0.0025084269885265378,
+  "c2_f": 17180.588114794242,
+  "tau1_s": 9.514731335221796,
+  "tau2_s": 43.09625090590815,
+  "coulombic_efficiency": 0.995,
+  "hppc_voltage_fit_rmse_v": 0.0025330469414353214,
+  "optimizer_success": true,
+  "optimizer_message": "`ftol` termination condition is satisfied."
+}

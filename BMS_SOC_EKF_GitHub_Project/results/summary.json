@@ -1,0 +1,18 @@
+{
+  "hppc_voltage_fit_rmse_v": 0.0025330469414353214,
+  "identification_success": true,
+  "ekf_initial_soc": 0.68,
+  "rmse_soc": 0.001811820537348398,
+  "rmse_percent": 0.1811820537348398,
+  "mae_soc": 0.0004347010795828619,
+  "mae_percent": 0.04347010795828619,
+  "max_abs_error_soc": 0.033518302917168286,
+  "max_abs_error_percent": 3.3518302917168286,
+  "final_error_soc": 6.610762880743248e-05,
+  "final_error_percent": 0.006610762880743248,
+  "within_3_percent_ratio": 0.9991666666666666,
+  "within_5_percent_ratio": 1.0,
+  "voltage_reconstruction_rmse_v": 0.006863670668488395,
+  "innovation_mean_v": 9.500253790324931e-05,
+  "innovation_std_v": 0.0068630131548220044
+}
